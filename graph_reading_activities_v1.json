@@ -109,5 +109,116 @@
                 "explanation": "The summary provides information about the types of books students borrowed and their relative popularity."
             }
         ]
+    },
+    "Plants Rooted in Mexican Culture": {
+        "id": "mexican_plants_001",
+        "title": "Plants Rooted in Mexican Culture",
+        "category": "Read and Interpret",
+        "data_source": "Simulated instructional data",
+        "directions": "Students conducted a survey to identify which traditional plants their families use at home for cooking, beverages, or other cultural practices. Study the graph and read the students' summary. Then answer the questions that follow.",
+        "graph": {
+            "type": "bar",
+            "title": "Traditional Plants Used by Surveyed Mexican Families",
+            "x_label": "Traditional Plant",
+            "y_label": "Number of Families",
+            "categories": [
+                "Nopal",
+                "Maíz",
+                "Epazote",
+                "Jamaica",
+                "Maguey"
+            ],
+            "values": [
+                55,
+                65,
+                30,
+                45,
+                15
+            ],
+            "y_min": 0,
+            "y_max": 70,
+            "y_interval": 5,
+            "color": "#4C78A8"
+        },
+        "summary_title": "Students' Survey Summary",
+        "summary": [
+            "Plants play an important role in Mexican culture, connecting generations through food, agriculture, and family traditions.",
+            "According to the survey, maíz (corn) was the most commonly used plant among the participating families.",
+            "More families reported using epazote than jamaica.",
+            "Nopal, which is commonly prepared in traditional Mexican dishes, was used by 55 families.",
+            "Maguey, a plant traditionally used for food, beverages, and fiber, was the least commonly reported plant in the survey."
+        ],
+        "questions": [
+            {
+                "id": 1,
+                "skill": "Identifying Inconsistencies",
+                "type": "sentence_selection",
+                "question": "Select the sentence in the summary that contains incorrect information according to the graph.",
+                "correct": [
+                    2
+                ],
+                "explanation": "The graph shows that 30 families reported using epazote, while 45 families reported using jamaica. Therefore, more families used jamaica than epazote."
+            },
+            {
+                "id": 2,
+                "skill": "Locating Information",
+                "type": "bar_selection",
+                "question": "Select the bar in the graph that represents the plant used by 45 families.",
+                "correct": [
+                    3
+                ],
+                "explanation": "The jamaica bar reaches 45 on the vertical axis."
+            },
+            {
+                "id": 3,
+                "skill": "Comparing Information",
+                "type": "multiple_selection",
+                "question": "Which two plants were used by fewer than 40 families? Select two answers.",
+                "options": [
+                    "Nopal",
+                    "Maíz",
+                    "Epazote",
+                    "Jamaica",
+                    "Maguey"
+                ],
+                "correct": [
+                    2,
+                    4
+                ],
+                "explanation": "Epazote was used by 30 families, while maguey was used by 15 families. Both values are below 40."
+            },
+            {
+                "id": 4,
+                "skill": "Making Inferences",
+                "type": "multiple_choice",
+                "question": "If students want to create an exhibit featuring the plant most commonly used by the surveyed families, which plant should they select?",
+                "options": [
+                    "Nopal",
+                    "Jamaica",
+                    "Maguey",
+                    "Maíz"
+                ],
+                "correct": [
+                    3
+                ],
+                "explanation": "Maíz was reported by 65 families, the highest number in the survey. It would therefore be the most appropriate choice based on the survey results."
+            },
+            {
+                "id": 5,
+                "skill": "Author's Purpose",
+                "type": "multiple_choice",
+                "question": "What is the main purpose of the students' survey summary?",
+                "options": [
+                    "To explain how to grow traditional Mexican plants",
+                    "To persuade families to use more traditional plants",
+                    "To inform readers about the use of traditional plants among the surveyed families",
+                    "To provide instructions for preparing Mexican dishes"
+                ],
+                "correct": [
+                    2
+                ],
+                "explanation": "The summary presents survey findings about the use of traditional plants among participating families. Its main purpose is to inform readers."
+            }
+        ]
     }
 }
