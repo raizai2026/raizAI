@@ -1,3 +1,4 @@
+import textwrap
 
 import streamlit as st
 import plotly.graph_objects as go
@@ -94,7 +95,7 @@ def create_bar_graph(graph, selected=None):
 
     fig.update_layout(
         title=dict(
-            text="Books Borrowed from<br>the School Library",
+            text="<br>".join(textwrap.wrap(graph["title"], width=34)),
             x=0.5,
             xanchor="center",
             font=dict(
