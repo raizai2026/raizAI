@@ -1,0 +1,113 @@
+{
+    "A Day at the Library": {
+        "id": "library_001",
+        "title": "A Day at the Library",
+        "category": "Read and Interpret",
+        "data_source": "Simulated instructional data",
+        "directions": "The school librarian recorded the number of books students borrowed during one week. Study the graph and read the librarian's summary. Then answer the questions that follow.",
+        "graph": {
+            "type": "bar",
+            "title": "Books Borrowed from the School Library",
+            "x_label": "Book Genre",
+            "y_label": "Number of Books Borrowed",
+            "categories": [
+                "Adventure",
+                "Mystery",
+                "Science Fiction",
+                "Biography",
+                "Fantasy"
+            ],
+            "values": [
+                40,
+                25,
+                35,
+                15,
+                50
+            ],
+            "y_min": 0,
+            "y_max": 60,
+            "y_interval": 5,
+            "color": "#4C78A8"
+        },
+        "summary_title": "Librarian's Weekly Summary",
+        "summary": [
+            "The school librarian collected information about the types of books students borrowed during one week.",
+            "Fantasy was the most popular genre among students.",
+            "More mystery books were borrowed than science fiction books.",
+            "Both adventure and fantasy had at least 40 books borrowed.",
+            "Biography was the least popular genre during the week."
+        ],
+        "questions": [
+            {
+                "id": 1,
+                "skill": "Identifying Inconsistencies",
+                "type": "sentence_selection",
+                "question": "Select the sentence in the summary that contains incorrect information according to the graph.",
+                "correct": [
+                    2
+                ],
+                "explanation": "The graph shows that 25 mystery books and 35 science fiction books were borrowed. Therefore, more science fiction books were borrowed than mystery books."
+            },
+            {
+                "id": 2,
+                "skill": "Locating Information",
+                "type": "bar_selection",
+                "question": "Select the bar in the graph that represents the genre with 35 books borrowed.",
+                "correct": [
+                    2
+                ],
+                "explanation": "The science fiction bar reaches 35 on the vertical axis."
+            },
+            {
+                "id": 3,
+                "skill": "Comparing Information",
+                "type": "multiple_selection",
+                "question": "Which two genres had fewer than 30 books borrowed? Select two answers.",
+                "options": [
+                    "Adventure",
+                    "Mystery",
+                    "Science Fiction",
+                    "Biography",
+                    "Fantasy"
+                ],
+                "correct": [
+                    1,
+                    3
+                ],
+                "explanation": "Mystery had 25 books borrowed, while biography had 15. Both values are below 30."
+            },
+            {
+                "id": 4,
+                "skill": "Making Inferences",
+                "type": "multiple_choice",
+                "question": "If the librarian wants to purchase more books based on the borrowing records, which genre should the librarian consider first?",
+                "options": [
+                    "Biography",
+                    "Mystery",
+                    "Fantasy",
+                    "Science Fiction"
+                ],
+                "correct": [
+                    2
+                ],
+                "explanation": "Fantasy had the highest number of books borrowed, suggesting the greatest demand during that week."
+            },
+            {
+                "id": 5,
+                "skill": "Author's Purpose",
+                "type": "multiple_choice",
+                "question": "What is the main purpose of the librarian's summary?",
+                "options": [
+                    "To explain how students can borrow books",
+                    "To inform readers about students' book preferences",
+                    "To persuade students to read biographies",
+                    "To describe the rules of the school library"
+                ],
+                "correct": [
+                    1
+                ],
+                "explanation": "The summary provides information about the types of books students borrowed and their relative popularity."
+            }
+        ]
+    }
+}

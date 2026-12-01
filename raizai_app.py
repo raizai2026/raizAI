@@ -1,11 +1,137 @@
 import streamlit as st
 from modules.reading import show_reading_module
+from modules.graph_reading import show_graph_reading_module
 from pathlib import Path
 
 # ==================================================
 # raizAI - ENGLISH LEARNING PLATFORM
 # Rooted in Culture. Moving Forward.
 # ==================================================
+
+
+# RAIZAI_READING_MENU_V1
+
+def show_reading_menu():
+
+    if "reading_mode" not in st.session_state:
+        st.session_state.reading_mode = None
+
+    mode = st.session_state.reading_mode
+
+    if mode is None:
+
+        st.header("📖 Reading")
+
+        st.write(
+            "Choose how you would like to practice "
+            "your English reading skills."
+        )
+
+        col1, col2 = st.columns(2, gap="large")
+
+        with col1:
+
+            with st.container(border=True):
+
+                st.markdown("## 📖")
+
+                st.subheader("Read and Understand")
+
+                st.write(
+                    "Explore engaging reading passages "
+                    "that connect to your interests, "
+                    "culture, and experiences."
+                )
+
+                st.markdown(
+                    "**Practice your skills in:**"
+                )
+
+                st.markdown(
+                    "- Main Idea\n"
+                    "- Vocabulary in Context\n"
+                    "- Supporting Details\n"
+                    "- Making Inferences\n"
+                    "- Author's Purpose"
+                )
+
+                st.caption(
+                    "Choose your English proficiency "
+                    "level and reading topic."
+                )
+
+                if st.button(
+                    "📖 Read and Understand",
+                    key="select_passage_reading",
+                    use_container_width=True
+                ):
+
+                    st.session_state.reading_mode = "passage"
+
+                    st.rerun()
+
+        with col2:
+
+            with st.container(border=True):
+
+                st.markdown("## 📊")
+
+                st.subheader("Read and Interpret")
+
+                st.write(
+                    "Explore graphs and informational "
+                    "summaries to strengthen your "
+                    "reading and interpretation skills."
+                )
+
+                st.markdown(
+                    "**Practice your skills in:**"
+                )
+
+                st.markdown(
+                    "- Identifying Inconsistencies\n"
+                    "- Locating Information\n"
+                    "- Comparing Information\n"
+                    "- Making Inferences\n"
+                    "- Author's Purpose"
+                )
+
+                st.caption(
+                    "Available to all English "
+                    "proficiency levels."
+                )
+
+                if st.button(
+                    "📊 Read and Interpret",
+                    key="select_graph_reading",
+                    use_container_width=True
+                ):
+
+                    st.session_state.reading_mode = "graph"
+
+                    st.rerun()
+
+    else:
+
+        if st.button(
+            "⬅ Back to Reading Menu",
+            key="back_to_reading_menu"
+        ):
+
+            st.session_state.reading_mode = None
+
+            st.rerun()
+
+        st.divider()
+
+        if mode == "passage":
+
+            show_reading_module()
+
+        elif mode == "graph":
+
+            show_graph_reading_module()
+
 
 st.set_page_config(
     page_title="raizAI | English Learning",
@@ -183,7 +309,7 @@ if st.session_state.selected_module:
     selected = st.session_state.selected_module
 
     if selected == "Reading":
-        show_reading_module()
+        show_reading_menu()
 
     else:
         st.header(f"🌺 {selected} Module")
@@ -194,6 +320,7 @@ if st.session_state.selected_module:
 
     if st.button("🏠 Back to Dashboard"):
         st.session_state.selected_module = None
+        st.session_state.reading_mode = None
         st.rerun()
 
 # ==================================================
